@@ -6,9 +6,18 @@
 
 I develop device drivers for chips and build Windows utilities. My Linux notes pair small C programs with experiments you can repeat in a terminal.
 
+### [TripCanvas](https://github.com/apple-666/CBMountain) · 把四天的旅行装进一个 HTML 文件
+
+从驯鹿园到雪岭怎么走？点图打开第 3 天的高德路线，选「详细时间线」还能对照四天的 75 项安排。自己改好行程后，导出一个网页，同行的人断网也能查时间、站点和照片。
+
+[![TripCanvas 第三天的行程与高德地图](https://raw.githubusercontent.com/apple-666/CBMountain/main/docs/tc-day3.jpg)](https://apple-666.github.io/CBMountain/?day=3#journey)
+
+[看路线](https://apple-666.github.io/CBMountain/?day=3#journey) · [English demo](https://apple-666.github.io/CBMountain/#en) · [下载离线编辑器](https://github.com/apple-666/CBMountain/releases/latest/download/TripCanvas.html) · [源码与 Star](https://github.com/apple-666/CBMountain)
+
+### 其他项目 · More projects
+
 | 项目 · Projects | 从这里开始 · Start here |
 | :--- | :--- |
-| **[TripCanvas](https://github.com/apple-666/CBMountain)** · [在线体验 / Demo](https://apple-666.github.io/CBMountain/) | 把行程、地图和相册导出为可离线浏览的单页网站。<br>Build an offline trip website with a visual editor, interactive itinerary and photos. |
 | **[EasyUnzip](https://github.com/apple-666/win_unrar_robot)** · Windows | 批量预览 ZIP / RAR，按压缩包分目录解压。<br>Preview a batch and extract each archive into its own folder. |
 | **[Linux C & Socket](https://github.com/apple-666/MyLinux-C)** · C / POSIX | 从文件描述符学到 TCP，动手运行本机回声服务。<br>Explore 93 C source files and run a localhost echo server. |
 
