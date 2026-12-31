@@ -1,10 +1,10 @@
 # apple-666
 
-**芯片软件工程师 · Chip Software Engineer**
+**芯片驱动工程师 · Chip Driver Engineer**
 
-我做芯片软件，也写让日常工作更轻松的 Windows 工具。这里整理了我用 C 学习 Linux 的实验，以及从重复操作中提炼出来的桌面工具。
+我做芯片驱动开发，也写让日常工作更轻松的 Windows 工具。这里整理了我用 C 学习 Linux 的实验，以及从重复操作中提炼出来的桌面工具。
 
-I work on chip software and build Windows utilities. My Linux notes pair small C programs with experiments you can repeat in a terminal.
+I develop device drivers for chips and build Windows utilities. My Linux notes pair small C programs with experiments you can repeat in a terminal.
 
 | 项目 · Projects | 从这里开始 · Start here |
 | :--- | :--- |
@@ -14,7 +14,7 @@ I work on chip software and build Windows utilities. My Linux notes pair small C
 
 ### 工具与实践 · Toolkit
 
-**C / C++**　芯片软件与系统编程 · Chip software and systems programming  
+**C / C++**　芯片驱动与系统编程 · Device drivers and systems programming  
 **Linux**　进程、线程与网络 · Processes, threads and networking  
 **Python / AI**　自动化与 AI 辅助开发 · Automation and AI-assisted development
 
